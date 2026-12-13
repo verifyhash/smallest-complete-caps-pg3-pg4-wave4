@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "New Upper Bounds on Smallest Complete Caps in PG(4, q) (q = 37, 41) and PG(3, q) (q = 109, 113, 127, 131, 137)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/smallest-complete-caps-pg3-pg4-wave4"
+doi: "10.5281/zenodo.25146071"
